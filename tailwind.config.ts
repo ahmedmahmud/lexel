@@ -136,7 +136,10 @@ export default {
           }
         }
       })
-    }
+    },
+    fontFamily: {
+      mono: 'JetBrains Mono',
+    },
   },
 
   plugins: [

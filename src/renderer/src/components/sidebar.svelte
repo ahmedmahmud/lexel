@@ -24,7 +24,7 @@
 </script>
 
 <div
-  class="h-lvh flex flex-col bg-bg text-text w-[300px]"
+  class="h-lvh bg-bg text-text w-[300px] flex-shrink-0"
 >
   {#if $treeStore && $treeStore.type === 'folder'}
     <ul class="h-full px-4 pb-4 pt-4" {...$tree}>

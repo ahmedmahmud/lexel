@@ -1,4 +1,5 @@
 @import './base.css';
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
 :root {
   --bg_h: #1d2021;
@@ -33,3 +34,46 @@
   --gray-dim:   #a89984;
   --orange-dim: #d65d0e;
 }
+
+.block {
+	display: block;
+}
+
+.inline {
+	display: inline;
+}
+
+code {
+	font-family: 'JetBrains Mono', Courier, monospace;
+}
+
+.cm-editor.cm-focused {
+	outline: none;
+}
+.cm-editor {
+	height: 100%;
+}
+
+.cm-line {
+	padding: 0;
+}
+
+.cm-wrap {
+	height: 100%;
+}
+.cm-scroller {
+	overflow: auto;
+}
+
+/* .cm-img-container {
+	display: 'block';
+	width: 100%;
+	text-align: 'center';
+}
+
+.cm-img {
+	display: 'block';
+	margin: '0 auto 0';
+	max-height: '24em';
+	padding: '0 1em 0';
+} */

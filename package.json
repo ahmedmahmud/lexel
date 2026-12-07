@@ -22,12 +22,22 @@
     "build:linux": "electron-vite build && electron-builder --linux"
   },
   "dependencies": {
+    "@codemirror/commands": "^6.3.3",
+    "@codemirror/lang-markdown": "^6.2.4",
+    "@codemirror/language": "^6.10.1",
+    "@codemirror/state": "^6.4.1",
+    "@codemirror/theme-one-dark": "^6.1.2",
+    "@codemirror/view": "^6.26.0",
     "@electron-toolkit/preload": "^3.0.0",
     "@electron-toolkit/utils": "^3.0.0",
     "@krowten/svelte-heroicons": "^0.1.0",
+    "@lezer/common": "^1.2.1",
+    "@lezer/highlight": "^1.2.0",
     "electron-updater": "^6.1.7",
     "fs-extra": "^11.2.0",
-    "iconify-icon": "^2.0.0"
+    "iconify-icon": "^2.0.0",
+    "pdfjs-dist": "^4.0.379",
+    "svelte-pdf": "^1.0.20"
   },
   "devDependencies": {
     "@electron-toolkit/eslint-config-prettier": "^2.0.0",

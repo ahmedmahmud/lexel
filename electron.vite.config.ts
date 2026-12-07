@@ -11,6 +11,9 @@ export default defineConfig({
     plugins: [externalizeDepsPlugin()]
   },
   renderer: {
+    optimizeDeps: {
+      exclude: ['pdfjs-dist']
+    },
     resolve: {
       alias: {
         '@renderer': resolve('src/renderer/src')
