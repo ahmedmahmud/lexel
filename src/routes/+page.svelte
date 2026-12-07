@@ -36,7 +36,7 @@
 </script>
 
 <!-- <img bind:this={img} alt="wow" class="w-10" /> -->
-<div class="flex items-stretch h-screen p-4 gap-4 pt-2 text-white">
+<div class="flex items-stretch h-screen text-white">
 	<Sidebar fs={data.fs} bind:open />
 	<Editor {open} />
 </div>

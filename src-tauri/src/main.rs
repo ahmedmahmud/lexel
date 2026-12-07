@@ -93,7 +93,7 @@ fn main() {
             // window.maximize().unwrap();
             // window.unmaximize().unwrap();
 
-            window.set_decorations(true).unwrap();
+            window.set_decorations(false).unwrap();
 
             Ok(())
         })

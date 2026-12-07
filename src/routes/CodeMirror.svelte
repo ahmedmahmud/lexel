@@ -43,7 +43,7 @@
 			baseStyling,
 			syntaxHighlighting(markdownHighlighting),
 			EditorView.lineWrapping,
-			lineNumbers(),
+			// lineNumbers(),
 			// highlightActiveLine(),
 
 			// App

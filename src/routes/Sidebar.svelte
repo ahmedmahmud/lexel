@@ -11,11 +11,11 @@
 		if (open) {
 			invoke('save_file', { path: open.path, data: $md });
 		}
-	}
+	};
 </script>
 
-<div class="w-52 h-full flex flex-col gap-4">
-	<div class="bg-black/10 p-2 rounded h-full flex flex-col justify-between">
+<div class="w-52 bg-black/20 h-full flex flex-col gap-4">
+	<div class="p-2 h-full flex flex-col justify-between">
 		<div class="flex flex-col gap-2">
 			{#each fs as file}
 				<button
@@ -36,11 +36,11 @@
 				<div class="i-ph-arrow-clockwise-bold m-auto" />
 			</button>
 			<button
-			class="bg-zinc-900/20 text-white p-3 rounded text-center flex items-center w-full"
-			on:click={() => save()}
-		>
-			<div class="i-ph-floppy-disk-back-bold m-auto" />
-		</button>
+				class="bg-zinc-900/20 text-white p-3 rounded text-center flex items-center w-full"
+				on:click={() => save()}
+			>
+				<div class="i-ph-floppy-disk-back-bold m-auto" />
+			</button>
 		</div>
 	</div>
 </div>
